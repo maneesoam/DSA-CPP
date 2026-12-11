@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/maneesoam/DSA-CPP/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/maneesoam/DSA-CPP/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/maneesoam/DSA-CPP/tree/master/0032-longest-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/maneesoam/DSA-CPP/tree/master/0242-valid-anagram) |
 | [0678-valid-parenthesis-string](https://github.com/maneesoam/DSA-CPP/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/maneesoam/DSA-CPP/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/maneesoam/DSA-CPP/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/maneesoam/DSA-CPP/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0242-valid-anagram](https://github.com/maneesoam/DSA-CPP/tree/master/0242-valid-anagram) |
 | [1096-brace-expansion-ii](https://github.com/maneesoam/DSA-CPP/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/maneesoam/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/maneesoam/DSA-CPP/tree/master/1357-apply-discount-every-n-orders) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/maneesoam/DSA-CPP/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/maneesoam/DSA-CPP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/maneesoam/DSA-CPP/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/maneesoam/DSA-CPP/tree/master/1202-smallest-string-with-swaps) |
