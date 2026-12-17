@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/maneesoam/DSA-CPP/tree/master/0069-sqrtx) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/maneesoam/DSA-CPP/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/maneesoam/DSA-CPP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/maneesoam/DSA-CPP/tree/master/1201-ugly-number-iii) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/maneesoam/DSA-CPP/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/maneesoam/DSA-CPP/tree/master/0069-sqrtx) |
 | [1201-ugly-number-iii](https://github.com/maneesoam/DSA-CPP/tree/master/1201-ugly-number-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/maneesoam/DSA-CPP/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/maneesoam/DSA-CPP/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -424,4 +426,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/maneesoam/DSA-CPP/tree/master/2301-match-substring-after-replacement) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/maneesoam/DSA-CPP/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
