@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/maneesoam/DSA-CPP/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/maneesoam/DSA-CPP/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/maneesoam/DSA-CPP/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/maneesoam/DSA-CPP/tree/master/1201-ugly-number-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/maneesoam/DSA-CPP/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/maneesoam/DSA-CPP/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -483,4 +484,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/maneesoam/DSA-CPP/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/maneesoam/DSA-CPP/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
